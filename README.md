@@ -85,7 +85,7 @@ Full column dictionary: **[DATA.md](DATA.md)**.
   title        = {{Multivariate Music Label Dataset}},
   year         = {2026},
   publisher    = {Zenodo / GitHub},
-  url          = {[<repo URL>](https://github.com/sammmmmye/multivariate-labels)},
+  url          = {https://github.com/sammmmmye/multivariate-labels},
   license      = {CC BY 4.0}
 }
 
