@@ -80,7 +80,7 @@ Full column dictionary: **[DATA.md](DATA.md)**.
 ### Citation
 
 ```bibtex
-@dataset{your-salami-labels,
+@dataset{multivariate2026,
   author       = {Zelin Ye, Min Chen},
   title        = {{Multivariate Music Label Dataset}},
   year         = {2026},
@@ -101,4 +101,4 @@ Full column dictionary: **[DATA.md](DATA.md)**.
 
 ## Contact
 
-<Your name / institution / email — replace before publishing>
+<Zelin Ye / University of Oxford / zelin.ye@linacre.ox.ac.uk>
