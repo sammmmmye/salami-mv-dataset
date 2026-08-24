@@ -81,11 +81,11 @@ Full column dictionary: **[DATA.md](DATA.md)**.
 
 ```bibtex
 @dataset{your-salami-labels,
-  author       = {<Your Name>},
+  author       = {Zelin Ye, Min Chen},
   title        = {{Multivariate Music Label Dataset}},
   year         = {2026},
   publisher    = {Zenodo / GitHub},
-  url          = {<repo URL>},
+  url          = {[<repo URL>](https://github.com/sammmmmye/multivariate-labels)},
   license      = {CC BY 4.0}
 }
 
