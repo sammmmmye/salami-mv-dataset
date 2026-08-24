@@ -80,13 +80,16 @@ Full column dictionary: **[DATA.md](DATA.md)**.
 ### Citation
 
 ```bibtex
-@dataset{multivariate2026,
-  author       = {Zelin Ye, Min Chen},
-  title        = {{Multivariate Music Label Dataset}},
-  year         = {2026},
-  publisher    = {Zenodo / GitHub},
-  url          = {https://github.com/sammmmmye/multivariate-labels},
-  license      = {CC BY 4.0}
+@dataset{ye_2026_22074918,
+  author       = {Ye, Zelin and
+                  Chen, Min},
+  title        = {Multivariate Music Label Dataset},
+  month        = aug,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.1},
+  doi          = {10.5281/zenodo.22074918},
+  url          = {https://doi.org/10.5281/zenodo.22074918},
 }
 
 @inproceedings{smith2011salami,
