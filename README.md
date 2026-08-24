@@ -1,4 +1,4 @@
-# SALAMI 2.0 — Multi-Variate Music Label Dataset
+# Multivariate Music Label Dataset
 
 Automatic multi-dimensional re-labelling of **464 tracks** from the
 [SALAMI 2.0](https://ddmal.music.mcgill.ca/research/SALAMI/) Internet Archive
@@ -82,7 +82,7 @@ Full column dictionary: **[DATA.md](DATA.md)**.
 ```bibtex
 @dataset{your-salami-labels,
   author       = {<Your Name>},
-  title        = {{SALAMI} 2.0 Multi-Variate Music Label Dataset},
+  title        = {{Multivariate Music Label Dataset}},
   year         = {2026},
   publisher    = {Zenodo / GitHub},
   url          = {<repo URL>},
