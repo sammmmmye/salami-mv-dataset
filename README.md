@@ -17,8 +17,7 @@ instrument presence — and all dimensions are joined into a single
 | `data/mood.xlsx` | bar | 80,909 | 4-class mood (Calm/Delighted/Sad/Angry) + vote distributions |
 | `data/vocal+instrument.xlsx` | bar | 80,909 | PANNs CNN14 family probabilities |
 | `data/genre+era.xlsx` | track | 464 | era + genre per track |
-| `scripts/` | — | — | all build scripts, one folder per dimension |
-| `docs/mood_pipeline.md` | — | — | detailed design notes for the mood classifier |
+| `mood_pipeline.md` | — | — | detailed design notes for the mood classifier |
 
 ## Quick start
 
