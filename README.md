@@ -71,17 +71,17 @@ Full column dictionary: **[DATA.md](DATA.md)**.
 
 ### Citation
 
+If you use SALAMI-MV, please cite the dataset and the SALAMI 2.0 corpus it is built on:
+
 ```bibtex
-@dataset{ye_2026_22074918,
-  author       = {Ye, Zelin and
-                  Chen, Min},
-  title        = {Multivariate Music Label Dataset},
-  month        = aug,
-  year         = 2026,
-  publisher    = {Zenodo},
-  version      = {v1.0.1},
-  doi          = {10.5281/zenodo.22074918},
-  url          = {https://doi.org/10.5281/zenodo.22074918},
+@dataset{ye2026salamimv,
+  author    = {Ye, Zelin and Chen, Min},
+  title     = {{SALAMI-MV}: Multivariate Music Label Dataset for 464 Tracks of {SALAMI} 2.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.22074917},
+  url       = {https://doi.org/10.5281/zenodo.22074917},
+  note      = {Concept DOI, all versions; see Zenodo for the version you used}
 }
 
 @inproceedings{smith2011salami,
@@ -90,7 +90,7 @@ Full column dictionary: **[DATA.md](DATA.md)**.
   title     = {Design and creation of a large-scale database of structural annotations},
   booktitle = {Proceedings of the International Society for Music Information Retrieval Conference},
   year      = {2011},
-  pages     = {555--560}
+  pages     = {555--559}
 }
 ```
 
