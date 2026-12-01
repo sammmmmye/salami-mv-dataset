@@ -40,7 +40,6 @@ Columns (detailed → coarse):
 | File | Rows | Key columns beyond the above |
 | --- | --- | --- |
 | `chord+tsdt_v2.xlsx` | 307,380 | `beat`, `chord_root`, `chord_quality`, `tsdt`, `key` (per-beat reference), `chord_score` |
-| `chord+tsdt_v1.xlsx` | 307,380 | same schema as v2 (plain template matching — see README) |
 | `key+tempo.xlsx` | 80,909 | `bar`, `key`, `key_mode`, `tempo_class`, `bpm`, `tempo_seg`, `tempo_change` (+ workbook sheets `Summary`, `TempoSegments`) |
 | `mood.xlsx` | 80,909 | `bar`, `dominant_mood`, `p_*`, `mixed` |
 | `vocal+instrument.xlsx` | 80,909 | `bar`, `h_*` |
