@@ -2,7 +2,7 @@
 
 Automatic multi-dimensional re-labelling of **464 tracks** from the
 [SALAMI 2.0](https://ddmal.music.mcgill.ca/research/SALAMI/) Internet Archive
-subset. Each track is labelled along six dimensions — genre & era, key &
+subset. Each track is labelled along 11 dimensions — genre & era, key &
 tempo, chords & TSDT (tonic/subdominant/dominant), mood, and vocal/
 instrument presence — and all dimensions are joined into a single
 **beat-level master table** (`data/merged.xlsx`).
@@ -16,7 +16,7 @@ instrument presence — and all dimensions are joined into a single
 | `data/chord+tsdt_v1.xlsx` | beat | 307,380 | chord labels v1 (plain template matching, reference variant) |
 | `data/key+tempo.xlsx` | bar | 80,909 | key (Krumhansl–Schmuckler, ±4-bar context), segmented tempo |
 | `data/mood.xlsx` | bar | 80,909 | 4-class mood (Calm/Delighted/Sad/Angry) + vote distributions |
-| `data/vocal+instrument.xlsx` | bar | 80,909 | PANNs CNN14 family probabilities (thresholded 0/1) |
+| `data/vocal+instrument.xlsx` | bar | 80,909 | PANNs CNN14 family probabilities |
 | `data/genre+era.xlsx` | track | 464 | era + genre per track |
 | `scripts/` | — | — | all build scripts, one folder per dimension |
 | `docs/mood_pipeline.md` | — | — | detailed design notes for the mood classifier |
@@ -54,12 +54,6 @@ Full column dictionary: **[DATA.md](DATA.md)**.
 - Python 3.14.5; librosa 1.0.0, scikit-learn 1.9.0, xgboost 3.4.1,
   lightgbm 4.7.0, pandas 3.0.5, joblib, openpyxl, soundfile;
   PANNs CNN14 weights (`Cnn14_mAP=0.431.pth`, Zenodo); torch 2.12 (cpu).
-- Build order: `genre+era` → `key+tempo` → `chord+tsdt` → `vocal+instrument`
-  → `mood` → `merged`.
-- **Caveat:** the scripts hard-code absolute paths of the original machine
-  (`ROOT = r"D:\DPhil\3rd Year\project 3"`); adjust `ROOT` and the audio
-  directory before re-running. Audio files are **not** part of this release
-  (see below).
 
 ## License & provenance
 
