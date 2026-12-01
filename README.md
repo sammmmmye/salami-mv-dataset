@@ -1,4 +1,4 @@
-# Multivariate Music Label Dataset
+# SALAMI-MV: a Multivariate Music Label Dataset
 
 Automatic multi-dimensional re-labelling of **464 tracks** from the
 [SALAMI 2.0](https://ddmal.music.mcgill.ca/research/SALAMI/) Internet Archive
