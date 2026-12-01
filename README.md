@@ -13,7 +13,6 @@ instrument presence — and all dimensions are joined into a single
 | --- | --- | --- | --- |
 | `data/merged.xlsx` | **beat** | 307,380 | master table, all dimensions joined (see DATA.md) |
 | `data/chord+tsdt_v2.xlsx` | beat | 307,380 | chord root/quality per beat + TSDT function (two-level detection) |
-| `data/chord+tsdt_v1.xlsx` | beat | 307,380 | chord labels v1 (plain template matching, reference variant) |
 | `data/key+tempo.xlsx` | bar | 80,909 | key (Krumhansl–Schmuckler, ±4-bar context), segmented tempo |
 | `data/mood.xlsx` | bar | 80,909 | 4-class mood (Calm/Delighted/Sad/Angry) + vote distributions |
 | `data/vocal+instrument.xlsx` | bar | 80,909 | PANNs CNN14 family probabilities |
